@@ -1,224 +1,86 @@
-#  Dilip Kumar V | Cybersecurity Engineer • Full Stack Developer • CTF Player
+<h1 align="center">
+  🏎️ LIGHTS OUT AND AWAY WE GO 🏁
+</h1>
 
-<div align="center">
+<h3 align="center">Hi, I'm [Your Name] — Software Engineer running full throttle on clean code</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Dilip%20Kumar%20V&fontSize=55&fontAlignY=38&color=0:00c6ff,50:0072ff,100:8e2de2&fontColor=ffffff&animation=fadeIn&desc=Cybersecurity%20%7C%20Full%20Stack%20Development%20%7C%20CTF%20Player&descAlignY=60&descColor=ffffff" width="100%"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=E10600&center=true&vCenter=true&width=600&lines=Pushing+commits+like+push-to-pass...;Debugging+at+300km%2Fh...;Currently+P1+in+%23OpenSource;Box+box+box+%E2%80%94+time+for+a+refactor" alt="Typing SVG" />
+</p>
 
-### ⚡ Building secure systems, breaking vulnerable ones, and shipping real-world products.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Cybersecurity+Student+from+R.M.K+Engineering+College;Hackathon+Winner+%F0%9F%8F%86+%7C+CTF+Runner-up+%F0%9F%94%A5;Building+secure+apps+with+AI+%2B+Blockchain+%2B+Web+Tech;Always+learning.+Always+building." />
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/TEAM-Full%20Stack%20Racing-E10600?style=for-the-badge&logo=formula1&logoColor=white" />
+  <img src="https://img.shields.io/badge/STATUS-In%20The%20Points-1E1E1E?style=for-the-badge&logo=speedtest&logoColor=white" />
+  <img src="https://img.shields.io/badge/CHASSIS-Open%20Source-15151E?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ---
 
-## 👨‍💻 About Me
+### 🏁 Race Weekend Overview
 
-```yaml
-Name: Dilip Kumar V
-Role: Cybersecurity Engineer | Full Stack Developer | CTF Player
-College: R.M.K College of Engineering and Technology
-Degree: B.E CSE (Cyber Security)
-Graduation: 2027
-CGPA: 7.16
-Location: Chennai, India
-
-Experience:
-  - Founder → C1CC4D0 CTF Team
-  - Frontend Developer Intern @ Codeship Pvt Ltd
-
-Cybersecurity Stack:
-  - Burp Suite
-  - Wireshark
-  - Nmap
-  - Ghidra
-  - VAPT
-  - Web Security
-
-Currently Building:
-  - PhishGPT
-  - Blockchain Voting System
-  - Secure E-Commerce Platform
-  - CTF Platform
 ```
-
-### 🏆 Recent Wins
-
-* 🥇 1st Place — CyberCom & Zapsters CTF (2026)
-* 🥉 3rd Place — Sri New Prince Hackathon (2025)
-* 🥉 3rd Place — SRMIST h7tex CTF
-* 🥉 3rd Place — SVCE CTF (2026)
-* Top 10 — Kumaraguru CTF
-
----
-
-# 🛠 Tech Stack
-
-<div align="center">
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-
-### Database + Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-
-</div>
-
----
-
-# 🚀 Featured Projects
-
-### 🔐 PhishGPT
-
-AI-powered phishing email detection browser extension.
-**Tech:** Flask, Chrome Extension, OpenAI API
-
-### 🗳 Blockchain Voting System
-
-Tamper-resistant voting platform with secure authentication.
-**Tech:** Python, MySQL, Blockchain
-
-### 🛒 Secure E-Commerce Platform
-
-OTP login + Razorpay + multi-vendor architecture.
-**Tech:** React, Flask, MySQL
-
-### 🕵️ TOR UnEvil
-
-Built to help Tamil Nadu Police identify illegal TOR activity.
-**Tech:** Cyber Threat Intelligence, Security Analysis
-
-### 🔎 Heaven Trail
-
-Digital evidence tracking system for cybercrime investigation.
-**Tech:** Cyber Forensics, Threat Tracking
-
----
-
-# ⚔️ Hacker Terminal
-
-```bash
-> initializing diliprx profile...
-> loading cybersecurity arsenal...
-
-[████████████████████] 100%
-
-✔ CTF Player Loaded
-✔ Full Stack Projects Loaded
-✔ Blockchain Projects Loaded
-✔ AI Security Projects Loaded
-✔ Hackathon Winner Badge Unlocked
-
-System Status: BUILDING THE FUTURE 🔥
+Driver:        [Your Name]
+Number:        [##]
+Team:          [Your Role / Company]
+Base:          [Your Location]
+Engine:        Coffee ☕ + Curiosity
+Championship:  Chasing clean architecture, one PR at a time
 ```
 
 ---
 
-# 📊 GitHub Analytics
+### 🏎️ Car Setup (Tech Stack)
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,java,go,docker,kubernetes,aws,git,figma" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=diliprx&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diliprx&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dilip__rx&theme=tokyonight&hide_border=true" />
-
-</div>
+| Component | Spec |
+|---|---|
+| **Front Wing (Frontend)** | React · TypeScript · Tailwind |
+| **Power Unit (Backend)** | Node.js · Python · Go |
+| **ERS (Databases)** | PostgreSQL · MongoDB · Redis |
+| **Pit Crew (DevOps)** | Docker · Kubernetes · GitHub Actions |
+| **Telemetry (Tools)** | VS Code · Postman · Figma |
 
 ---
 
-# 🧠 Coding Profiles
+### 📊 Championship Standings
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=dracula&title_color=E10600&icon_color=E10600&text_color=ffffff&bg_color=15151E&border_color=E10600" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=dark&background=15151E&border=E10600&ring=E10600&fire=E10600&currStreakLabel=E10600" height="165" />
+</p>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/dilip__rx/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge\&logo=tryhackme\&logoColor=red)](https://tryhackme.com/p/CleObsecure)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/diliprx/)
-
-</div>
-
----
-
-# ⚡ Competitive Highlights
-
-```bash
-CTF Rankings Unlocked:
-🥇 CyberCom & Zapsters - 1st Place
-🥉 SRMIST h7tex - 3rd Place
-🥉 SVCE CTF - 3rd Place
-🏅 Kumaraguru CTF - Top 10
-
-Hackathons:
-🥉 New Prince Engineering - 3rd Place
-🏅 Sairam Engineering - Top 5
-🏅 SVCE Hackathon - Top 4
-```
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=dracula&title_color=E10600&text_color=ffffff&bg_color=15151E&border_color=E10600" />
+</p>
 
 ---
 
-# 📈 Contribution Graph
+### 🏆 Podium Finishes (Featured Projects)
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=diliprx&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
+| 🥇 P1 | 🥈 P2 | 🥉 P3 |
+|---|---|---|
+| **[Project One](#)**<br>Short description of what it does | **[Project Two](#)**<br>Short description of what it does | **[Project Three](#)**<br>Short description of what it does |
 
 ---
 
-# 🎯 Current Goals
+### 📻 Radio Check (Connect with Me)
 
-* Crack more CTF competitions 🔥
-* Master advanced cybersecurity concepts
-* Build production-ready SaaS products
-* Contribute to open source
-* Land top internships
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/diliprx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/diliprx/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/dilip__rx/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge\&logo=tryhackme\&logoColor=red)](https://tryhackme.com/p/CleObsecure)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:dilipvenkat2006@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-E10600?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://twitter.com/yourhandle"><img src="https://img.shields.io/badge/Twitter-15151E?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-1E1E1E?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</p>
 
 ---
 
-<div align="center">
+<p align="center">
+  <i>"It's lights out and away we go — every commit is a lap, every merge is a pit stop done right."</i>
+</p>
 
-### "Hack. Build. Secure. Repeat."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00c6ff,50:0072ff,100:8e2de2" width="100%"/>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yourusername&color=E10600&style=flat-square&label=PROFILE+LAPS" />
+</p>
